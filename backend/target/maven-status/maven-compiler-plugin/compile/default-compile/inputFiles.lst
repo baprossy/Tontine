@@ -1,0 +1,10 @@
+/srv/tontine/backend/src/main/java/com/prosper/tontine/TontineBackendApplication.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/config/SecurityConfig.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/domain/Contribution.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/domain/Member.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/repo/ContributionRepository.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/repo/MemberRepository.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/web/HealthController.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/web/RestExceptionHandler.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/web/SpaController.java
+/srv/tontine/backend/src/main/java/com/prosper/tontine/web/TontineController.java

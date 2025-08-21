@@ -1,0 +1,13 @@
+com/prosper/tontine/web/TontineController.class
+com/prosper/tontine/TontineBackendApplication.class
+com/prosper/tontine/web/TontineController$CreateContribution.class
+com/prosper/tontine/repo/ContributionRepository.class
+com/prosper/tontine/repo/MemberRepository.class
+com/prosper/tontine/config/SecurityConfig.class
+com/prosper/tontine/web/HealthController.class
+com/prosper/tontine/web/SpaController.class
+com/prosper/tontine/domain/Member.class
+com/prosper/tontine/domain/Member$MemberBuilder.class
+com/prosper/tontine/domain/Contribution.class
+com/prosper/tontine/web/RestExceptionHandler.class
+com/prosper/tontine/domain/Contribution$ContributionBuilder.class
