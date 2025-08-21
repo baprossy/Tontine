@@ -1,0 +1,12 @@
+# backend (Java/Maven)
+backend/target/
+backend/.idea/
+*.iml
+
+# frontend (Vite/Node)
+frontend/node_modules/
+frontend/dist/
+
+# OS/logs
+.DS_Store
+*.log
